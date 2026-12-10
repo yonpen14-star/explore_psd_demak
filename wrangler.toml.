@@ -1,0 +1,4 @@
+
+name = "explore-order-api"
+main = "worker.js"
+compatibility_date = "2026-12-10"
